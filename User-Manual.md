@@ -6,4 +6,4 @@
 ![](https://i.imgur.com/kU9LjoQ.png)
 
 * Insert user credential 
-![Insert User Credential](Repo_Basitah/pic3.png)
+![](https://github.com/STIW3054-A172/Repo_Basitah/blob/master/user%20manual/pic3.png)
