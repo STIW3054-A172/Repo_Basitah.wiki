@@ -6,7 +6,7 @@
 ![](https://i.imgur.com/kU9LjoQ.png)
 
 * Insert user credential 
-![](https://github.com/STIW3054-A172/Repo_Basitah/blob/master/user%20manual/pic3.png)
+![](https://i.imgur.com/35TrRA2.png)
 
 * Run the project
-![](https://github.com/STIW3054-A172/Repo_Basitah/blob/master/user%20manual/pic4.png)
+![](https://i.imgur.com/GhyO3uj.png)
