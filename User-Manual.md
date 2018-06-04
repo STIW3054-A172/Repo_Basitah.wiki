@@ -5,7 +5,8 @@
 * Open Project
 ![](https://i.imgur.com/kU9LjoQ.png)
 
-* Insert user credential 
-
+* Insert user credential
+![](https://i.imgur.com/laVPIJl.png) 
 
 * Run the project
+![](https://i.imgur.com/rCeVLBq.png)
