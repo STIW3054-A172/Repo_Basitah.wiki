@@ -14,6 +14,6 @@
 
 
 
-### To get the user credential, the developer need to create a twitter Application as shown in the picture below.However, the developer need  to log in to their twitter account to create this apps.
+### To get the user credential, the developers need to create a Twitter Application as shown in the picture below. However, the developer need to log in to their twitter account to create this app.
 
 ![](https://i.imgur.com/2AndTu0.png)
